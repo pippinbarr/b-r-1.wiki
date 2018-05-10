@@ -4,7 +4,7 @@ Just started up this project after thinking of it, I think, last night? Very rec
 
 My initial foray was just to make a title screen for the collection, which I managed okay. Found out you can have multiple palettes which makes life easier by a lot. So the title screen is just wall tiles in the shape of letters to spell out _v r 4_ and the "title" of the game is, for now, "Pippin Barr presents..." so that that comes up in the initial dialog and then the title of the game.
 
-Next things: 
+Next things:
 - transition from the main title to the next thing.
 - the question of whether there should be a menu system or just the sequence of the games (I think the latter since there's no particular reason why any of these will be all that long? Or... should there be?
 - should this actually be called 'b r' (for "Bitsy Reality"?) and thus b r 1, b r 2, b r 3? That would be kind of funny. But then I also like the idea that this, too, is a _v_irtual reality and so constitutes _v r 4_? But perhaps a menu system is going to be appropriate...
@@ -25,3 +25,31 @@ Bitsy makes some stuff really hard. If I want to make versions of the games that
 At the same time, I don't want to get too deep into the 'beauty' of these things, since that's not really the idea? The idea is still pretty utilitarian, but I need to evoke the original settings (u r 1, Marfa) and contexts (the bed, radiator, plinths, water, etc.). So it turns into a tile-based drawing challenge perhaps more than anything else, at least at the base level of evoking the scene. And _then_ the philosophical elements around the interactions, the reconfigurations, the representational possibilities (of water, of hiding) and so on come in.
 
 So next task will be to draw myself a better version of v r 1. I'm starting to seriously think I should demake them individually, though, and then just create a menu for the package itself which constitutes v r 4. I think it could be hellish trying to manage three separate games in one? Biggish decision though? Or not? Unsure.
+
+---
+
+# Thursday, 10 May 2018, 12:06
+
+Just wanting to list the configurations in the original v r 1 so I can think about them:
+
+- Start (outside default room)
+- Door down
+- Door in floor (as in you fall down into the room)
+- Door to door (gives us a spatial requirement)
+- Floating objects (sounds impossible?)
+- Floating room (oh boy)
+- Hole in floor (hmmm)
+- Intersection
+- Lean (one leaning on another)
+- Locked out
+- No light
+- Organised
+- Pieces (in disorder)
+- Sunken (into the ground, but oriented normally)
+- Upside down (huh...)
+- Window to window
+- End (inside default room with the door closed and 'locked')
+
+Also here is a picture of the default configuration of the room:
+
+![](images/v-r-1-default-room.png)
