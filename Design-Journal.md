@@ -75,3 +75,33 @@ A small addendum to this. There are 17 rooms including start and end in the game
 - Window to window
 
 And then we have Start and End on either side. But it probably doesn't matter since the middle 15 are randomised at run time I believe?
+
+---
+
+# Thursday, 10 May 2018, 13:57
+
+Having spent a little time trying to construct the initial v r 1 room in Bitsy I thought I'd write some notes about the thoughts and questions that has triggered. Here's what I came up with in that session alongside the Unity version:
+
+![](images/v-r-1-default-room-bitsy-attempt-1.png)
+![](images/v-r-1-default-room.png)
+
+So first of all there are _questions of legibility_ at the outset, notably if we imagine someone playing this game who has no familiarity with either v r 1 or u r 1:
+
+- Does the radiator look like it's meant to be a radiator?
+- Does the bed look like a bed or a big weird tv?
+- etc. Does anything look like the thing it's meant to evoke? And given that the original room (u r 1) is kind of _about_ the evocation of some sort of space that a human might be in and what kind of person and so on?
+
+There are also something like _question of spatiality_?
+
+- The door is currently bird's eye but ought to be in this kind of fake tilted perspective.
+- Right now the window wall is a full tile higher than the opposite wall. Could this be forgiven as a trick of perspective? It's like this out of a kind of necessity: the window wall needs to fit both a window and the radiator below the window - that's non-negotiable and can't be done in a single tile I think. (Not to mention that the wall should be higher than the avatar!) The back wall is one tile out of nervousness about showing the bed, trunk, and tube... if I were obeying perspective they would be flush with the base of the wall and thus occluded - with a two-tile-high wall they would be completely invisible, which isn't okay.
+
+And just to break out of that format, since I'm not sure it was helping, I think there's an overriding need (that overrides space and perspective) that you can definitely see all the items in the room. That means: window, radiator, bed, trunk, tube. That strikes me as non-negotiable.
+
+I kind of like how this does somewhat relate to the underlying Schneider reference? His work is about spatiality and the seen and unseen and spatial composition. It's funny to grapple with it in this highly constraint way. It's in some ways a way of reaching for some of the ideas around the difficulties of craft that he works with? He struggles with imperfect materials to make things identical, perfect, I'm struggling with a perfect materials to make things legible, humanised, real.
+
+I see a need to make the room one tile taller (at least) to allow for the door to have an extra tile for 3Dness, and to better represent the space between the bed and the window wall.
+
+But that brings me to the other question, which is the _default room relative to reconfigurations/transformations_. It's one thing to successfully make a version of the default room, it's another to be able to then transform that room in the 'same' ways as the original game did. That's a whole other kettle of fish I'll write about separately, but for now just let me note that there are fundamentals like: can you fit two the rooms end to end on the screen in the first place? That's a hard limit, since it makes no sense to me to spread any given scene across two rooms. I mean, maybe if I have to, but I prefer the totality being on one screen.
+
+So there's complexity going on here, quite a lot of it.
