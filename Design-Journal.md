@@ -53,3 +53,25 @@ Just wanting to list the configurations in the original v r 1 so I can think abo
 Also here is a picture of the default configuration of the room:
 
 ![](images/v-r-1-default-room.png)
+
+12:12
+
+A small addendum to this. There are 17 rooms including start and end in the game, numbered 1-17 and then displayed in random order except Start and End. The order of rooms in the Unity UI is like this:
+
+- Intersection
+- Door down
+- Door in floor
+- Door to door
+- Floating objects
+- Floating room
+- Hole in floor
+- Lean
+- Locked out
+- No light
+- Organised
+- Pieces
+- Sunken
+- Upside down
+- Window to window
+
+And then we have Start and End on either side. But it probably doesn't matter since the middle 15 are randomised at run time I believe?
