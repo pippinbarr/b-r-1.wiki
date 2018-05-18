@@ -105,3 +105,31 @@ I see a need to make the room one tile taller (at least) to allow for the door t
 But that brings me to the other question, which is the _default room relative to reconfigurations/transformations_. It's one thing to successfully make a version of the default room, it's another to be able to then transform that room in the 'same' ways as the original game did. That's a whole other kettle of fish I'll write about separately, but for now just let me note that there are fundamentals like: can you fit two the rooms end to end on the screen in the first place? That's a hard limit, since it makes no sense to me to spread any given scene across two rooms. I mean, maybe if I have to, but I prefer the totality being on one screen.
 
 So there's complexity going on here, quite a lot of it.
+
+---
+
+# Friday, 18 May 2018, 14:11
+
+Several days later because I went off to Yellowknife to teach a workshop about creating worlds with Unity and its terrain generator etc.
+
+## Unique sprites
+
+A think I want to note explicitly here is that _Bitsy only allows one instance of any single sprite in the entire game_ (in this way it's like the avatar too - the avatar only exists in one room in the editor, making that the starting room of course). That complicates matters for me because it means that when I make certain elements in the game sprites (notably for now the bed, radiator, trunk, and tube) they're only usable in one room. If I want to have a radiator in another room (which obviously I have to) I have to make a new radiator for that room. If I want two radiators in the same room (e.g. when there is a duplication effect) I need to create two radiators for that specific room.
+
+This is blatantly super annoying at a technical level. A solution would be to render all the objects as tiles instead so that they're immediately repeatable, but that has a couple of flaws. One is purely aesthetic: I'd be throwing away one of my colours in a game that already only has three colours available (background, tile, sprite/avatar). The other reason is more ontological/conceptual - the radiator, trunk, tube, bed fit better as sprites than they do as tiles - they're "items in the world" rather than structural properties or decorative properties, which seems to be the function of tiles. They're not walls, they're objects, and thus sprites make the most sense for them (this way they can also have descriptive dialog, for example, if wanted, though that brings its own conflicts).
+
+Also on a conceptual level, this seems to fit very nicely with the objectives of v r 1. I mentioned this in the commit where I discovered this ([984beb9](https://github.com/pippinbarr/v-r-4/commit/984beb95121b726e3e70b419252fb8cdb518996a)), but it feels like there's a relationship here between Bitsy and Gregor Schneider's process. A better fit than what I did in the original v r 1 using Unity. Specifically, if Schneider is all about duplication through painstaking effort - through actually doing the work to create the duplicate and put it in place, then this Bitsy experience is more accurate. There really are two radiators, for example, not just a prefab used twice, not just a cut and paste. It's two objects under the hood, and that strikes me as appropriate.
+
+## Game jam?
+
+So now that I'm back from Yellowknife and before I go to Naples, I have it in mind to finish this game. That would be a pretty intense burst of work that would take over the weekend etc., but I think it would be nice to finish something - it's been a while, and this feels like a project that's perhaps within reach?
+
+My only caution, I guess, is that some of the ideas underlying this process are turning out to be kind of complex. I still haven't resolved the water situation for v r 3 for example - tricky. Tricky. Hmm. Nor, really, the contents of the plinths in v r 2. So there's a lot of thinky work needed, and it's not clear that would be improved by moving fast?
+
+Not to mention the question of documentation with MDMA in a speed-oriented way? Maybe it'll all be fine.
+
+I should probably just try and see.
+
+## So then
+
+Off I go I think. Work work. At the very least I think I have a clear path for working on v r 1. So that's what I'll do for right now.
