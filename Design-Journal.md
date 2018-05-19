@@ -133,3 +133,25 @@ I should probably just try and see.
 ## So then
 
 Off I go I think. Work work. At the very least I think I have a clear path for working on v r 1. So that's what I'll do for right now.
+
+---
+
+# Saturday, 19 May 2018, 12:15
+
+Back to work on this warm, cloudy Saturday. Yesterday I did manage to dive into making a few of the v r 1 rooms. I made: door-to-door (finished it), hole in floor (partially), locked out, organised, window-to-window. Each of them introduced thoughts, constraints, weirdnesses, etc. This is the point of doing this kind of project of course.
+
+Things that are on my mind include...
+
+_The relationship between v r 1 the actual game, v r 1 the conceptual process, u r 1 the original work, v r 1 the Bitsy remake_. Specifically, it's pretty obvious that there's no real way for me to 'just' literally recreate the different v r 1 scenarios in Bitsy because some of them rely very specifically on affordances of Unity that don't exist in Unity. Something like the version in which the rooms lean on each other, for instance, or where the room floats in the sky. Those are 3D specific ideas that rely on perceiving a true 3D space (I think?). So how do I approach that with Bitsy? I seem to have a couple of possibilities. One is that I try to visually recreate the v r 1 scenarios, even when they're not really functional in the same way - create the appearance of the floating room by just representing the light from its doorway, say. I'm not sure that's satisfying because it doesn't really engage with the ideas behind v r 1, which were to think about Schneider-esque work in the context of a game engine, how to create repetition and variation, to work with the materials at hand etc. Part of the problem, even, might be that I don't or didn't really have a firm grip on what v r 1 was truly about? It shares more, perhaps, with my variations games than with Schneider? At any rate, the second option, in response to this, is to try to create the version of v r 1 I _would have made_ in Bitsy - that would mean creating Bitsy-oriented versions of the original room. This is already kind of weird because I'm clearly looking to recreate the _Unity_ versions of scenarios by having, for instance, this 2D/3D appearance that evokes my Unity version of the room rather than Schneider's version... really painted myself into a weird corner here?
+
+That's really the biggest conceptual 'moment' going on here. It'll end up applying to all the other games (v r 2, v r 3) too, because in each case you have to ask if you're remaking the game or the idea. The 'idea' seems far more interesting, frankly. Consider something like v r 3 where, rather than try to redraw complex different kinds of waters from the original game, you seek out waters from existing Bitsy games and put those in instead? (Does Bitsy have a default water though? That I can parameterise? Not really. And then I'll run into palette stuff too... fuck...)
+
+_Are the dialogs any good?_ I popped some dialogs into the start room that describe things when you walk into them. It's kind of satisfying and gives a little more worldiness to the space. However there's an instance in which this interacts with my idea you could look through the window by having it not be a wall (so you can occupy its space): you can 'look at' the radiator from the window, which is literally impossible in the actual space because the radiator is recessed below the window. That bothers me enough that I suspect it's better to not make the window 'visitable', just make it a wall and live with it. There are these constant interactions between visuals and physics, specially the fact this is true 2D and not isometric or similar, despite the fact I'm drawing it as isometric to evoke some of the Unity perspective. Trade-offs.
+
+_Time?_ There's the notion of time in the original game. Both in terms of a timer that switches rooms after a set period no matter what, and a timer that switches rooms more quickly if you stand in a trigger area. Those two ideas don't seem reproducible in raw Bitsy - any room switching is instant. You could delay by creating a sequence of multiple rooms than have to be quickly passed through I suppose, but hmm. The falling through the floor is the big one because it relied on a timer to pull you to the next level, but allowed you to experience the time of falling. (This stuff is only really a thing for v r 1, the other two don't really involve time at all.)
+
+Those are the big three for now I suppose? Along with technical difficulties that are continuous and inevitable.
+
+Just thought that perhaps a Bitsy specific formal version could be to reconstruct the room space in a different order - randomised within the same space it traditionally occupies? Palette is another thing that can be done. Animation is yet another that could be interesting (every piece could be in flux between all possible representations?). It seems like it should be possible to replace some of the impossible rooms with Bitsy-rooms anyway.
+
+And now, back to work for a bit to make any more 'easy' rooms I can make.

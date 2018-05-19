@@ -34,10 +34,12 @@
 ### Door down
 ### Door in floor
 ### Floating objects
-### Floating room
-### Lean
-### Pieces
-### Sunken
+### Floating room < impossible?
+### Lean < impossible?
+### Pieces < randomised within same space?
+### Palette swap
+### Animated tiles
+### Sunken < impossible?
 ### Upside down
 ### No light
 ### End (Locked in)
