@@ -155,3 +155,19 @@ Those are the big three for now I suppose? Along with technical difficulties tha
 Just thought that perhaps a Bitsy specific formal version could be to reconstruct the room space in a different order - randomised within the same space it traditionally occupies? Palette is another thing that can be done. Animation is yet another that could be interesting (every piece could be in flux between all possible representations?). It seems like it should be possible to replace some of the impossible rooms with Bitsy-rooms anyway.
 
 And now, back to work for a bit to make any more 'easy' rooms I can make.
+
+---
+
+# Saturday, 19 May 2018, 14:44
+
+Another burst on the game has seen me produce a few more rooms and run into a couple more things worth extracting from the commits I think. (Though this is making me think about MDMA and the kind of give and take involved in differentiating commit messages from journal entries. What is the difference? What are the accessibility implications? What are the use-cases?)
+
+Aaaaanyway. Key things noticed:
+
+- _Physics_. In the versions of the room that involve rotation (door down, door in floor) I intuitively made the decision that the Bitsy version would recreate the _outcome_ of the physics in Unity. In the editor in Unity the bed, tube, and trunk are all just stuck to the 'wall' in those two scenes, all perfection. But when the game runs they have Rigidbodies and fall down, so by the time the player sees them they're in some kind of mess on the new 'floor'. In Bitsy I drew new sprites that represented the items on the floor or leaning on the wall. A big reason for that, actually, was that I did initially do the version where they stick to the wall (because I'd been studying the editor view in Unity), but it was very unclear as an image. I could have clarified with dialog, but it was a bit ugly - so I'm happier visually with what we have now. I guess an interesting thing here is that there's a clear desire to evoke the aesthetic of the _game_, which was kind of trying to evoke a mood from the original (in a videogame way). So there's an aesthetic through-line, not just a pure conceptual one. In "emulating" the physics I'm just drawing things so they look like they fell, though because I spent so much time with the original I know, for instance, that the bed often just leans on the wall.
+
+- _Palette_. It's neat to recognise I can use the palette to create the 'dark' room where the light is off. Simple and effective.
+
+- _Dialog_. As above to some extent, but it's becoming more and more clear that the texts are useful and interesting. There was certainly a point where I imagined just not including them at all, but they're necessary and can give definite flavour and clarity to the work. I think a very flat descriptive tone will make sense here and will go with the simple aesthetics. It's also nice in that it leverages a key core feature of Bitsy to take some of the pressure off the rest to represent Unity-esque things.
+
+- _Concept / appearance_. As I go I'm starting to accept the game will probably be a _mix_ of things that seek to recreate the look/feeling of the Unity version (e.g. simulating physics above), and things that recapture the conceptual nature of the Unity version (e.g. in the bit where the room has fallen into pieces rather than having them overlapping etc. in Bitsy it's more natural/accurate to just intermingle tiles all within the same room space. It looks good too.) I'm kind of happy with this, and I think it reveals a key decision/pressure point.
