@@ -56,15 +56,29 @@
 - ~~Duplicate door in floor, but flipped~~
 - ~~Furniture jumbled in similar way~~
 
-### Intersection
 ### Upside down
+- ~~Duplicate start room~~
+- ~~Turn bed over~~
+- ~~Reverse radiator and window~~
+
+### Intersection
+- ~~Place original room~~
+- ~~Draw 90º rotation room over/in it (hard, so hard)~~
+- Write dialog for the window sprite that at least lets me describe a little of what's in there
 
 ### Palette swap
+- ~~Duplicate original~~
+- ~~Create a zany palette (currently CMY which are like the 'opposite' of K-based greys)~~
+
+### Maybe an inventory one where you collect all the elements
+- ~~Duplicate original~~
+- ~~Replace all objects with items and dialog for pickup~~
+- Where would this one actually end? How would you know you can pick anything up? Can you end on picking them all up?
+
 ### Animated tiles
-### One more bitsy replacement scene...
+
 
 ### End (Locked in)
-
-### Floating room < impossible?
-### Lean < impossible?
-### Sunken < impossible?
+- ~~Duplicate~~
+- ~~Remove door etc.~~
+- (Wonder whether this should be the item collection one?)
