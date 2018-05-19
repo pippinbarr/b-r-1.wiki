@@ -2,7 +2,6 @@
 
 ## General
 
-- Experiment with a terrain tile to allow for texture outside the room?
 - Dialog for all rooms
 - Exits for all rooms
 - Number font for interstitials
@@ -11,6 +10,8 @@
 - ~~__ACTUALLY LOOKS KIND OF GOOD__ Experiment with a floor tile (in order to throw certain things into relief like the hole in the floor)~~
 - ~~Add window sprite/item to all rooms~~
 - ~~Fix broken sprite placement~~
+- ~~__SADLY NO__ Experiment with dialogs+exits (can they coexist? It would help for ending on the window each time...)~~
+- ~~__I THINK IT LOOKS ALRIGHT?__ Experiment with a terrain tile to allow for texture outside the room?~~
 
 ## The rooms
 
@@ -72,6 +73,7 @@
 - ~~Place original room~~
 - ~~Draw 90º rotation room over/in it (hard, so hard)~~
 - Write dialog for the window sprite that at least lets me describe a little of what's in there
+- Should the intersection be somewhat processual instead? You have the original and then you add the second over the top (replacing tiles as needed? Or is that foolish because it will miss out on some of the more obviously intersecting ideas? Perhaps so...)
 
 ### Palette swap
 - ~~Duplicate original~~
