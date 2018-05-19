@@ -3,6 +3,10 @@
 ## General
 
 - Experiment with a terrain tile to allow for texture outside the room?
+- Dialog for all rooms
+- Exits for all rooms
+- Number font for interstitials
+- Interstitials
 - ~~__ACTUALLY LOOKS KIND OF GOOD__ Experiment with a floor tile (in order to throw certain things into relief like the hole in the floor)~~
 
 ## The rooms
@@ -76,7 +80,10 @@
 - Where would this one actually end? How would you know you can pick anything up? Can you end on picking them all up?
 
 ### Animated tiles
-
+- ~~Duplicate start~~
+- ~~Animate tiles on and off~~
+- ~~Animate sprites on and off (opposite to tiles)~~
+- (Hadn't realised animations are only two frames)
 
 ### End (Locked in)
 - ~~Duplicate~~
