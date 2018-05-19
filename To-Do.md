@@ -7,7 +7,10 @@
 - Exits for all rooms
 - Number font for interstitials
 - Interstitials
+
 - ~~__ACTUALLY LOOKS KIND OF GOOD__ Experiment with a floor tile (in order to throw certain things into relief like the hole in the floor)~~
+- ~~Add window sprite/item to all rooms~~
+- ~~Fix broken sprite placement~~
 
 ## The rooms
 
