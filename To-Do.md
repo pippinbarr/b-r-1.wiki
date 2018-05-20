@@ -3,6 +3,7 @@
 ## Release
 
 - Send to press???
+- Capstone essay???
 
 - ~~__CAPSTONE CAN GO IN THE WIKI__ Write improved README (consider the capstone essay idea)~~
 - ~~Make press kit~~
@@ -15,8 +16,6 @@
 ---
 
 ## General
-
-- Investigate bug around input (seems to get stuck)
 
 - ~~__ACTUALLY LOOKS KIND OF GOOD__ Experiment with a floor tile (in order to throw certain things into relief like the hole in the floor)~~
 - ~~Add window sprite/item to all rooms~~
@@ -40,6 +39,7 @@
 - ~~Add number to final scene, since it's meant to have one~~
 - ~~Page background to black?~~
 - ~~Fixed size in browser? (480x480? 640x640? Or the scaling is okay?)~~
+- ~~__KNOWN ISSUE. IF I WERE A GOOD PERSON I COULD TRY TO FIX AND DO A PULL REQUEST__ Investigate bug around input (seems to get stuck)~~
 
 ---
 
