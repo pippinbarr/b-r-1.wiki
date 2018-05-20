@@ -2,7 +2,6 @@
 
 ## Release
 
-- Add page to my website
 - Send to press???
 
 - ~~__CAPSTONE CAN GO IN THE WIKI__ Write improved README (consider the capstone essay idea)~~
@@ -11,6 +10,7 @@
   - ~~__NOT THE BEST FOR THIS GAME__ GIF?~~
   - ~~Video?~~
   - ~~Write texts~~
+- ~~Add page to my website~~
 
 ---
 
