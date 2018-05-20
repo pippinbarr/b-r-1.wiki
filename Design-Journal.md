@@ -183,3 +183,27 @@ _Bitsy-specifics_. There's a marked difference between working with Bitsy as Bit
 _Scale_. On the way back from coffee earlier it occurred to me that this project is a pretty ok size all on its own already and that it might make more sense to just release this on its own and then to v r 2 and v r 3 separately. I like that not least because it means I could actually finish the entire thing by the end of the weekend I believe. But also I think it's respectful of the project, which has involved a good amount of thought and grappling with ideas. I think it also makes sense as a way of having a MDMA exemplar that's not too enormous and scattered over time. If I polish this off and do things like write the "capstone" essay at the end, it'll be a nice vision of how the method can work. (This requires me to write another manifesto now I think.)
 
 _Naming_. Following on from the above, it makes sense to rename the project in this case. Importantly, I feel this lets me go back to my idea of naming this game _b r 1_ (Bitsy Reality 1), which is fun and feels like it works well with the overall concept.
+
+---
+
+# Sunday, 20 May 2018, 14:41
+
+Made a good bit of headway in the last session. The main task was placing exits. I think I covered the details and decisions pretty well in the commit message to be honest, but I felt like I ought to write a journal entry just to stay productive?
+
+## MDMA
+
+I'm definitely thinking about how this project relates to MDMA specifically - I feel like it's possibly quite a good scale to point people to if they're wanting to look at a total piece of work that uses that method. The journal has 4200 words right now, the commits are around the same (and there are 20 commits just now), the scale of the game itself is moderate, it changed directions pretty strongly (when I went from v r 4 to b r 1), there are a couple of manifestos (I should write another), the todos are pretty much on point, etc. Even at this scale it's a lot of reading, a lot of material, but it seems manageable in a way some of my other stuff hasn't been?
+
+## What now?
+
+I still have to add dialog throughout the game, that's the really big final activity in terms of it being completed. That's 'just writing' though and is made significantly easier by the fact that I'll just be option-clicking on objects and writing descriptive text. Generally speaking the text can be flat and repetitive (the tube remains a tube), but then there are opportunities to communicate more specific ideas, like darkness or views through windows. So I think that will be fun and will kind of complete the game. Seems like a single push could get me all the way to a finished game.
+
+Then I obviously have to write the press kit and contemplate whether this is even worth sending to press in the first place?
+
+## Capstone?
+
+Jonathan has talked about the idea of "capstone" essays that give people access to a project's ideas without overwhelming them. It certainly occurs to me that that's something I want to do for this project. Or perhaps this is a partial stage of it? It seems like there's room for a fairly pithy piece of writing (500 words? 1000 words?) that lay out the key ideas in the piece, nail down its history of development, and reflect on how it went. (That sounds a fair bit like a presskit, maybe they'll be interchangeable.) It seems a good challenge to write that document and then perhaps put it right at the front of the repository in the README? I guess it could realistically be a version of an artist's statement? It kind of makes me think of those things you find in books that have guidelines for thinking about the text more closely?
+
+## Wiki?
+
+I don't honestly know how happy I am with the journal/todos being separate from the main repository? I thought the wiki approach would be awesome, but is it? Maybe it is. It misses out on that idea that if you check out the version associated with the entry you have the version that was the context when it was written? That's a strong bond that's a shame to lose... you can still do it by checking the date/time and finding the related commit I guess, perhaps that's sufficient.

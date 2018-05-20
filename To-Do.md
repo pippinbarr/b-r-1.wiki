@@ -2,16 +2,20 @@
 
 ## General
 
-- Dialog for all rooms
-- Exits for all rooms
-- Number font for interstitials
-- Interstitials
+- Dialog for all rooms/objects
 
 - ~~__ACTUALLY LOOKS KIND OF GOOD__ Experiment with a floor tile (in order to throw certain things into relief like the hole in the floor)~~
 - ~~Add window sprite/item to all rooms~~
 - ~~Fix broken sprite placement~~
 - ~~__SADLY NO__ Experiment with dialogs+exits (can they coexist? It would help for ending on the window each time...)~~
 - ~~__I THINK IT LOOKS ALRIGHT?__ Experiment with a terrain tile to allow for texture outside the room?~~
+- ~~__NAH.__ Determine room order by playthrough~~
+- ~~__YEAH.__ Determine room order by intuition and staging~~
+  - ~~Start = 1 / Door to door = 5 / No light = 11 / Pieces = 13 / Palette = 9 / Intersection = 2 / Locked out = 10 / Inventory = 14 / Window to window = 16 / Hole in floor = 8 / Upside down = 15 / Animation = 7 / Door down = 3 / Floating objects = 6 / Door in floor = 4 / Organised = 12 / End = 17~~
+- ~~Exits for all rooms~~
+- ~~__WENT WITH NUMBERS__ Number font for interstitials? (Or will this be with dialog?)~~
+- ~~__WENT WITH IN-ROOM NUMBERING, SINCE THE ORIGINAL HAS NO INTERSTITIALS__ Interstitials~~
+
 
 ## The rooms
 
