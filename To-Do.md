@@ -1,8 +1,18 @@
-# v r 1
+# b r 1
+
+## Release
+
+- Write improved README (consider the capstone essay idea)
+- Make press kit
+  - Screenshots
+  - ~~__NOT THE BEST FOR THIS GAME__ GIF?~~
+  - ~~Video?~~
+- Send to press???
+- Add page to my website
+
+---
 
 ## General
-
-- Dialog for all rooms/objects
 
 - ~~__ACTUALLY LOOKS KIND OF GOOD__ Experiment with a floor tile (in order to throw certain things into relief like the hole in the floor)~~
 - ~~Add window sprite/item to all rooms~~
@@ -15,7 +25,19 @@
 - ~~Exits for all rooms~~
 - ~~__WENT WITH NUMBERS__ Number font for interstitials? (Or will this be with dialog?)~~
 - ~~__WENT WITH IN-ROOM NUMBERING, SINCE THE ORIGINAL HAS NO INTERSTITIALS__ Interstitials~~
+- ~~Dialog for all rooms/objects~~
+  - ~~Default text for window: "Through the window you can see a small room containing a bed, a metal trunk, and a metal tube. The light is on and the door is open."~~
+  - ~~Default text for radiator: "A radiator."~~
+  - ~~Default text for trunk: "A metal trunk."~~
+  - ~~Default text for tube: "A metal tube."~~
+  - ~~Default text for bed: "A bed with a pillow and a folded blanket."~~
+- ~~Fix organised (believe it has 12 floor tiles instead of 10)~~
+- ~~__WENT WITH YES__ Should door-down and door in floor be thinner?__~~
+- ~~Add number to final scene, since it's meant to have one~~
+- ~~Page background to black?~~
+- ~~Fixed size in browser? (480x480? 640x640? Or the scaling is okay?)~~
 
+---
 
 ## The rooms
 

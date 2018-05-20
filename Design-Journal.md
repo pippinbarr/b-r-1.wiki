@@ -207,3 +207,17 @@ Jonathan has talked about the idea of "capstone" essays that give people access 
 ## Wiki?
 
 I don't honestly know how happy I am with the journal/todos being separate from the main repository? I thought the wiki approach would be awesome, but is it? Maybe it is. It misses out on that idea that if you check out the version associated with the entry you have the version that was the context when it was written? That's a strong bond that's a shame to lose... you can still do it by checking the date/time and finding the related commit I guess, perhaps that's sufficient.
+
+---
+
+# Sunday, 20 May 2018, 18:07
+
+Second entry of the day. The game is essentially finished now I think? I wrote the dialog for all the rooms and fixed a few bits and pieces like 'organised' having an incorrect number of tiles and so forth, nothing deeply interesting about it?
+
+Well the dialog writing was interesting because it's kind of the 'other half' of Bitsy's system of representation, I suppose it's partially what 'makes up for' the low resolution - the high resolution of words. It's a relief to be able to describe things twice so that things aren't lost through the sheer abstraction of the 8x8 pixel images. Drawing a bed leaning against a wall is not straightforward, for instance, and it's good to know that if the player approaches it (at least in one case) they will get a description of what it is.
+
+Made a trailer for the game and took some screenshots. The trailer is just the first room and then a freeze-frame of the second, no need to go overboard. Just slowly putting together the press materials for the thing now, with the idea that by the end of today it will be fully releasable and I could send it out to press (not that anyone will cover this).
+
+In the end I think this is quite probably a game that will interest only me. It's been a great test-drive of Bitsy, it's been a really interesting engine-translation project from my perspective, and I think it's a good model use of my current understanding of MDMA as it stands. So I think it has ticked a lot of personal boxes. Being universally loved and admired is likely not something it has to look forward to, but it serves its purpose.
+
+Reflecting briefly on design/development, it's been interesting to me how it started slow with quite a lot of false-starts and thinking around the engine and how I would use it, but then really the vast majority of the project has been done in the last three days. You still need that conceptual work up front (for a conceptual project at least?) but it's good to know that when things are more or less 'settled' it's possible to motor through. Unsure whether the quality of thought is diminished by moving this fast, but hopefully not.
