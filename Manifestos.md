@@ -22,3 +22,9 @@
 - What happens when you do the same thing with different tools?
 - Can you ever do the same thing twice?
 - Who are you, anyway? What is this?
+
+---
+
+# Manifesto #3 -- Sunday, 20 May 2018, 14:51
+
+u r 1 is a room by Gregor Schneider, made multiple times, striving for authenticity and identical reproduction. v r 1 is a game made in Unity that seeks to recreate the spirit of u r 1 in the context of a game engine. Reproduction is just cut-and-paste, so v r 1 focuses on manipulations and variations of the space that are Unity's equivalent of carpentry. b r 1 is a game made in Bitsy that seeks to recreate the spirit of v r 1 in another game engine. Bitsy is similar to Unity in that it provides a way to make worlds you walk in, but it's different in being 2D and vastly more constrained in its possibilities, from palettes to pixels to interactions. b r 1 is thus a reflection on how this process of double translation can take place, thinking about both u r 1 and v r 1 and producing something similar but new, that shows the marks of the original artwork and the original videogame, but also has the creases and lines of Bitsy as well. b r 1 shows you what Bitsy is like, and what Unity is like, and what Gregor Schneider's u r 1 is like.
