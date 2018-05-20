@@ -2,18 +2,21 @@
 
 ## Release
 
-- Write improved README (consider the capstone essay idea)
+- Add page to my website
+- Send to press???
+
+- ~~__CAPSTONE CAN GO IN THE WIKI__ Write improved README (consider the capstone essay idea)~~
 - ~~Make press kit~~
   - ~~Screenshots~~
   - ~~__NOT THE BEST FOR THIS GAME__ GIF?~~
   - ~~Video?~~
   - ~~Write texts~~
-- Add page to my website
-- Send to press???
 
 ---
 
 ## General
+
+- Investigate bug around input (seems to get stuck)
 
 - ~~__ACTUALLY LOOKS KIND OF GOOD__ Experiment with a floor tile (in order to throw certain things into relief like the hole in the floor)~~
 - ~~Add window sprite/item to all rooms~~
