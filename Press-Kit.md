@@ -51,8 +51,6 @@ _b r 1_ is an open source game licensed under a [Creative Commons Attribution-No
 
 [![Trailer Thumbnail](https://img.youtube.com/vi/wWGxpc5c8nQ/0.jpg)](https://www.youtube.com/watch?v=wWGxpc5c8nQ)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wWGxpc5c8nQ?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
 ## Images
 
 ![Start](images/press/start.png) ![Door to door](images/press/door-to-door.png) ![Intersection](images/press/intersection.png) ![Palette Swap](images/press/palette-swap.png) ![Window to window](images/press/window-to-window.png) ![Organised](images/press/organised.png)
