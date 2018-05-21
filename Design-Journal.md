@@ -221,3 +221,11 @@ Made a trailer for the game and took some screenshots. The trailer is just the f
 In the end I think this is quite probably a game that will interest only me. It's been a great test-drive of Bitsy, it's been a really interesting engine-translation project from my perspective, and I think it's a good model use of my current understanding of MDMA as it stands. So I think it has ticked a lot of personal boxes. Being universally loved and admired is likely not something it has to look forward to, but it serves its purpose.
 
 Reflecting briefly on design/development, it's been interesting to me how it started slow with quite a lot of false-starts and thinking around the engine and how I would use it, but then really the vast majority of the project has been done in the last three days. You still need that conceptual work up front (for a conceptual project at least?) but it's good to know that when things are more or less 'settled' it's possible to motor through. Unsure whether the quality of thought is diminished by moving this fast, but hopefully not.
+
+---
+
+# Sunday, 20 May 2018, 20:05
+
+Okay, well I think the game is done as much as it'll get done at this point. Remaining points to think about are sending it to press people (I guess I will since it's just sort of the right thing to do and a way to keep my eye in) and writing this idea of a 'capstone' or kind of description/summary essay that can be read by people who want to get a more detailed fix on the project without reading thousands of words of process documentation. I guess to write that I just need to read the commits and this process journal and whittle it into a shape that's accessible for people, probably with links to specific journal entries, commits, maybe screenshots, etc.? I like the idea, just have to convince myself to actually do it. Not that it's needed desperately for release, but it's likely something I should write sooner rather than later so that it's fresh in my mind - seems like it should/can be a 'hot take'.
+
+In the end this project went really well. _b r 2_ and _b r 3_ lie in my future with their own fairly interesting issues and challenges that I'll gladly accept. I guess I need to think about whether I just start _b r 2_ right away or whether I return to the Love game now? Hard to say. That's thinking for another time. Bye for now.
