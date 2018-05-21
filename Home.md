@@ -2,6 +2,9 @@
 
 This is the process documentation wiki for the game _b r 1_. The process documentation available here is the result of following the [MDMA](http://www.gamesasresearch.com/mdma) (Method for Design Materialisation and Analysis), an approach to game design recoverability that forms the basis of the [Games as Research](http://www.gamesasresearch.com/) project I am part of with [Rilla Khaled](http://www.rillakhaled.com/) and [Jonathan Lessard](https://jonathanlessard.net/).
 
+### [[Closing Statement]]
+An essay written with reference to this repository and documentation that serves as a high-level analysis of the design and development process and outcomes of the game.
+
 ### [[To Do]]
 The todo list of practical tasks for the project.
 
