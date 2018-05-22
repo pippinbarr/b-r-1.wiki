@@ -39,3 +39,8 @@ u r 1 is a room by Gregor Schneider, made multiple times, striving for authentic
 [_v r 1_](http://www.pippinbarr.com/2016/05/19/v-r-1/) is a videogame made by Pippin Barr that recreates Schneider's _u r 1_ in the [Unity](http://unity3d.com/) game engine. In an effort to evoke Schneider's passionate carpentry and attention to detail, _v r 1_ presents the room in a series of different configurations, duplications, and deconstructions. In digital spaces, duplication is trivial, and so variation is used to replace it.
 
 [_b r 1_](http://pippinbarr.github.io/b-r-1) is a videogame made by Pippin Barr that recreates _v r 1_ in the [Bitsy](https://ledoux.itch.io/bitsy) game engine. _v r 1_ is in 3D, in first-person, has sound effects, simulates physics, but Bitsy games are in 2D, in third-person, are silent, are static. _b r 1_ is a game made to explore what happens when you translate a game from one engine to another, from Unity to Bitsy, while fighting to keep the underlying ideas of the original game in tact.
+
+_How do you draw _u r 1_ with 8x8 pixel tiles?_  
+_What does it mean to see everything at once?_  
+_What does Bitsy want?_  
+_What would Gregor Schneider do?_
