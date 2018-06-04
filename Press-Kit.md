@@ -28,7 +28,7 @@ Where _v r 1_ grapples with Schneider's _u r 1_ by creating digital/virtual vari
 
 I started _b r 1_ as a way to make something in Bitsy, which I was very interested in as a simple but powerful game-creation environment. After started out with Bitsy trying to make something "weird" but having no direction, I realised it could be interesting (to me at least) to try to recreate some of my own work as a way to grapple with the environment's possibilities. Originally I was going to remake my games _v r 1_, _v r 2_, and _v r 3_ as a package I would call _v r 4_. I liked the idea that Bitsy, too, creates _virtual realities_. While working on the _v r 1_ translation, though, it became apparent that it would be a big enough project to be self-sustaining. Calling it _b r 1_ at that point seemed funny and appropriate.
 
-_b r 1_ was also made to some extent as a model example of my current understanding of the game development documentation approach I'm working on with my colleagues Rilla Khaled and Jonathan Lessard. We've come to call this approach the [MDMA](http://www.gamesasresearch.com/mdma) (for me it stands for _Method for Design Materialisation and Analysis_) and it forms a fundamental part of our [Games as Research](http://www.gamesasresearch.com/) project. By making a small and nicely self-contained project, I figured it would be a good way to demonstrate the documentation process. 
+_b r 1_ was also made to some extent as a model example of my current understanding of the game development documentation approach I'm working on with my colleagues Rilla Khaled and Jonathan Lessard. We've come to call this approach the [MDMA](http://www.gamesasresearch.com/mdma) (for me it stands for _Method for Design Materialisation and Analysis_) and it forms a fundamental part of our [Games as Research](http://www.gamesasresearch.com/) project. By making a small and nicely self-contained project, I figured it would be a good way to demonstrate the documentation process.
 
 If you're interested in the top-level ideas engaged with in this project you can read its [[Closing Statement]], an essay that explores its key themes. If you want to, you can also read a blow-by-blow history of the game's development by reading its [process documentation wiki](https://github.com/pippinbarr/b-r-1/wiki) and by going through its [commit history](https://github.com/pippinbarr/b-r-1/commits/master).
 
@@ -57,7 +57,7 @@ _b r 1_ is an open source game licensed under a [Creative Commons Attribution-No
 
 ## Press
 
-- Coming soon?
+- Pierre Corbonais. [v r 1/b r 1](http://oujevipo.fr/general/6874-v-r-1b-r-1/). Oujevipo. 29 May 2018. (An incredible Twine-based interactive 'review'.)
 
 ## Additional Links
 
